@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <link rel="shortcut icon" href="../images/todo_favicon.png" type="image/x-icon">
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/common.css">
+    <link rel="stylesheet" href="./styles/write.css">
+    <title>글쓰기 | To Do list</title>
+</head>
+<body>
+    <div id="wrap">
+        <header>
+            <h1><a href="./index.html">To Do</a></h1>
+            <nav>
+                <!-- #이름: <a href="#search">검색</a>  #옆에 이름을 쓰면 아이디란 의미 -->
+                <!-- #: <a href="#">검색</a> (연결파일이 준비되지 않은 경우) 임시링크인 경우 링크가 만들어지면 #표시 지워야함 -->
+                <!-- (X) <a href="#./index.html"></a> (O) <a href="./index.html"></a> -->
+                <a href="#" class="search"><img src="./images/search.png" alt="검색하기"></a>
+                <a href="#" class="all_menu"><img src="./images/menu.png" alt="전체메뉴보기"></a>
+            </nav>
+        </header>
+        <div class="tab_menu">
+            <a href="#all_con" class="active all">All(3)</a>
+            <a href="#" class="today">Today(0)</a>
+        </div>
+        <ol class="tab_contents" id="all_con">
+            <li class="contents1 contents">
+                <a href="#" class="date">12.31</a>
+                <a href="#">매일 책 15분 읽기 목표</a>
+            </li>
+            <li class="contents2 contents">
+                <a href="#" class="date">12.31</a>
+                <a href="#">치과 스케일링하기</a>
+            </li>
+            <li class="contents3 contents">
+                <a href="#" class="date">12.31</a>
+                <a href="#">새해 다이어리 구입하기</a>
+            </li>
+        </ol>
+        <form action="#" method="get" id="write_form">
+            <div id="write_wrap">
+                <textarea placeholder="add a new tesk" name="write_contents" id="write_contents"></textarea><!-- 여러줄 입력창 -->
+                <button type="button" id="confirm_btn" onclick="window.location.href='./write_complete.html'"><img src="./images/enter.png" alt="등록하기"></button>
+            </div>
+        </form>
+        <a href="#" id="write_fab"><img src="./images/new_btn_disable.png" alt="할일등록하기"></a>
+        <!-- fab == floating action button -->
+    </div>
+    <!-- <hr> -->
+    <!-- 복습용 -->
+    <!-- <div id="wrap">
+        <div id="header">
+            <h1>To Do</h1>
+            <div id="gnb">
+                <h2>검색</h2>
+                <h2>메뉴</h2>
+            </div>
+        </div>
+        <div class="tab_menu">
+            <h2>All(3)</h2>
+            <h2>Today(0)</h2>
+        </div>
+        <div class="tab_contents">
+            <div class="contents1">
+                <p class="date">01.20.Tue</p>
+                <p>회원증 꼭 챙기기</p>
+            </div>
+            <div class="contents2">
+                <p class="date">01.20.Tue</p>
+                <p>자유 수영 가기</p>
+            </div>
+            <div class="contents3">
+                <p class="date">01.21.Wed</p>
+                <p>세탁소에서 코트 찾아오기</p>
+            </div>
+        </div>
+        <div class="write_wrap">
+            <p>add a new task</p>
+            <p id="confirm_btn">등록</p>
+        </div>
+        <h2 id="write_fab">할일등록</h2>
+    </div> -->
+</body>
+</html>

@@ -1,0 +1,83 @@
+/* 통합 디자인 위치 common.css */
+/* 개별 파일별 디자인 금지 */
+body {background-color: rgba(0,0,0,0.15);}
+#wrap {
+    width: 440px;
+    height: 95vh; min-height: 956px;
+    background-color: #fff;
+    margin: 5px auto 0;
+    padding: 45px 15px 0;
+}
+#wrap header {
+    overflow: hidden;
+}
+#wrap header h1 {
+    float: left;
+}
+#wrap header h1 a {
+    font-size: 1.5rem;/* 25px */
+    font-weight: 900;
+}
+#wrap header nav {
+    float: right;
+}
+#wrap header nav a {}
+#wrap header nav a img {}
+#wrap header nav .search {margin-right: 10px;}
+#wrap header nav .search img {}
+#wrap header nav .all_menu {}
+#wrap header nav .all_menu img {}
+#wrap .tab_menu {
+    margin: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+#wrap .tab_menu a {
+    line-height: 48px;
+    font-size: 1.13rem;/* 18px */
+    display: inline-block;
+    color: #888;
+}
+#wrap .tab_menu .active {
+    font-weight: 600;
+    color: #000;
+}
+#wrap .tab_menu .all {margin-right: 10px;}
+#wrap .tab_menu .today {}
+#wrap .tab_contents {
+    
+}
+#wrap .tab_contents .contents {
+    border-bottom: 1px solid #ddd;
+    overflow: hidden;
+
+}
+#wrap .tab_contents .contents a {
+    float: left;
+    line-height: 48px;
+}
+/* 상태선택자 :hover */
+/* #wrap .tab_contents .contents:hover {}
+#wrap .tab_contents .contents a:hover {} */
+#wrap .tab_contents .contents:hover a {
+    /* li에 올렸을 때 a가 선택된다 */
+    font-weight: 600;
+    color: #3183FF;
+    border-bottom: 1px solid #3183FF;
+}
+#wrap .tab_contents .contents .date {
+    width: 72px;
+    text-align: center;
+}
+#wrap .tab_contents .contents .date+a {
+    width: calc(100% - 72px);
+}
+#wrap .tab_contents .contents1 {}
+#wrap .tab_contents .contents2 {}
+#wrap .tab_contents .contents3 {}
+#wrap #write_fab {
+    position: fixed;
+    /* position: absolute; 다른요소와 겹칠 때*/
+    right:50px; bottom: 50px;
+}
+#wrap #write_fab:hover img {filter: grayscale(100%) drop-shadow(0 0 10px #9ac3ff);}
+#wrap #write_fab img {}
