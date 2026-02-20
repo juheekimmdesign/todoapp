@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <link rel="shortcut icon" href="../images/todo_favicon.png" type="image/x-icon">
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/common.css">
+    <link rel="stylesheet" href="./styles/index.css">
+    <title>To Do list</title>
+</head>
+<body>
+    <div id="wrap">
+        <header>
+            <h1><a href="./index.html">To Do</a></h1>
+            <nav>
+                <!-- #이름: <a href="#search">검색</a>  #옆에 이름을 쓰면 아이디란 의미 -->
+                <!-- #: <a href="#">검색</a> (연결파일이 준비되지 않은 경우) 임시링크인 경우 링크가 만들어지면 #표시 지워야함 -->
+                <!-- (X) <a href="#./index.html"></a> (O) <a href="./index.html"></a> -->
+                <a href="#" class="search"><img src="./images/search.png" alt="검색하기"></a>
+                <a href="#" class="all_menu"><img src="./images/menu.png" alt="전체메뉴보기"></a>
+            </nav>
+        </header>
+        <div class="tab_menu">
+            <a href="./index.html" class="all">All(4)</a>
+            <a href="./today2.html" class="today active">Today(1)</a>
+        </div>
+        <ol class="tab_contents" id="all_con">
+            <li class="contents4 contents">
+                <a href="#" class="date">02.20</a>
+                <a href="#">복습하기</a>
+            </li>
+        </ol>
+        <a href="./write2.html" id="write_fab"><img src="./images/new_btn_able.png" alt="할일등록하기"></a>
+        <!-- fab == floating action button -->
+    </div>
+</body>
+</html>
